@@ -1,0 +1,13 @@
+package com.arrays.nareshit.sorting;
+
+import java.util.Arrays;
+
+public class BubbleSort {
+	public static void main(String[] args) {
+		int[] a = new int[] {};
+		System.out.println("array before bubble sort");
+		System.out.println(Arrays.toString(a));
+		System.out.println("array after bubble sort");
+	}
+
+}
