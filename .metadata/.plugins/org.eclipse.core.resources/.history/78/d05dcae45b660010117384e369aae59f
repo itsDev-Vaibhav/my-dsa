@@ -1,9 +1,0 @@
-package com.arrays.nareshit.sorting;
-
-public class BubbleSort_P2 {
-
-	public static void main(String[] args) {
-
-	}
-
-}
